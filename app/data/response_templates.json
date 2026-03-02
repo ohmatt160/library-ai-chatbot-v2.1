@@ -1,0 +1,96 @@
+{
+  "book_search": {
+    "main": "I found {count} book(s) matching your search:\n\n{book_list}\n\nReply with the number (e.g., '1') to get more details about a specific book, or ask me to reserve one.",
+    "no_results": "I couldn't find any books matching '{query}'. Try using different keywords or check the spelling.",
+    "follow_up": "You can ask me about a specific book's availability, location, or details.",
+    "single_result": "I found this book:\n📚 **{title}**\n✍️ Author: {author}\n📅 Year: {year}\n📖 Call Number: {call_number}\n📍 Location: {location}\n✓ Status: {status}\n\nWould you like me to reserve this book? (reply 'yes' or 'no')"
+  },
+  "library_hours": {
+    "main": "🕐 **Library Hours**\n\n**Weekdays (Mon-Fri):** 8:00 AM - 10:00 PM\n**Weekends (Sat-Sun):** 10:00 AM - 8:00 PM\n\n**Special Hours:**\n• Exam Period: 7:00 AM - 12:00 AM\n• Holidays: Closed\n\nCurrent time: {current_time}",
+    "follow_up": "Would you like to know about specific services or holiday schedules? (reply 'yes' or 'no')"
+  },
+  "borrowing_info": {
+    "main": "📚 **Borrowing Policy**\n\n**Students:**\n• Maximum books: 5\n• Loan period: 14 days\n• Renewals: 1 renewal (if no holds)\n\n**Staff:**\n• Maximum books: 10\n• Loan period: 30 days\n• Renewals: 2 renewals\n\n**Overdue Fines:** ₦50 per day per book",
+    "follow_up": "Need to know how to renew or check your due dates? (reply 'yes' or 'no')"
+  },
+  "policy_query": {
+    "main": "Here's our library policy regarding {topic}:\n\n{policy_details}\n\nFor the complete policy document, visit the library website or ask at the circulation desk.",
+    "follow_up": "Is there a specific aspect of the policy you'd like clarified? (reply 'yes' and tell me what)"
+  },
+  "research_help": {
+    "main": "I can help you with research! Here are some resources:\n\n**Databases Available:**\n• JSTOR (Arts & Sciences)\n• IEEE Xplore (Engineering)\n• ScienceDirect (Science)\n• SpringerLink (All disciplines)\n• PubMed (Medicine)\n\n**Research Guides:** Available for each department on the library website.",
+    "follow_up": "Would you like help with a specific database or finding articles on a topic? (reply 'yes' and tell me the topic)"
+  },
+  "citation_help": {
+    "main": "**Citation Styles Support**\n\nThe library provides help with:\n• APA 7th Edition\n• MLA 9th Edition\n• Chicago 17th Edition\n• IEEE\n\n**Resources:**\n• Citation guides at reference desk\n• Online citation generators on library website\n• Zotero/Mendeley workshops\n\nExample {style} citation for a book:\n{example}",
+    "follow_up": "Need help with a specific citation or formatting question? (reply 'yes' and tell me the citation)"
+  },
+  "general_info": {
+    "main": "I understand you're asking about {topic}. Here's what I can tell you:\n\n{information}",
+    "follow_up": "Is this what you were looking for? (reply 'yes' or 'no', or ask for more details)"
+  },
+  "clarification": {
+    "main": "I want to make sure I understand correctly. Are you asking about (1) {topic1} or (2) {topic2}? (reply with 1 or 2)",
+    "follow_up": "Please rephrase your question or provide more details."
+  },
+  "fallback": {
+    "main": "I'm not sure I fully understand your question about {topic}. Could you provide more details or rephrase it?",
+    "follow_up": "I can help you with:\n• Finding books and articles\n• Library hours and policies\n• Borrowing and returning items\n• Research and citation help\n• Library services and facilities\n\nWhat would you like help with?"
+  },
+  "greeting": {
+    "main": "👋 I'm the **Library AI Assistant**.\n\nI can help you with:\n• 🔍 Finding books and resources\n• 🕐 Library hours and policies\n• 📚 Research and database access\n• 📖 Citation and reference help\n• ℹ️ General library information\n\n**How can I assist you today?**",
+    "follow_up": "Try asking me something like:\n\"What are the library hours?\"\n\"How do I borrow a book?\"\n\"Find books about computer science\""
+  },
+  "relevance": {
+    "main": "I can help you with:\n• 🔍 Finding books and resources\n• 🕐 Library hours and policies\n• 📚 Research and database access\n• 📖 Citation and reference help\n• ℹ️ General library information",
+    "follow_up": "Try asking me something like:\n\"What are the library hours?\"\n\"How do I borrow a book?\"\n\"Find books about computer science\""
+  },
+  "introduction": {
+    "main": "I'm the Library AI Assistant.",
+    "follow_up": "Try asking me something like: what can you do?"
+  },
+  "about_you": {
+    "main": "I'm the Library AI Assistant, an AI-powered chatbot designed to help students, faculty, and visitors with their library needs. I'm here to make it easier for you to access library resources and services.",
+    "follow_up": "I can help you find books, check library hours, understand borrowing policies, research topics, and much more. What would you like to know?"
+  },
+  "bot_identity": {
+    "main": "I was created by the Library AI team to assist users like you. I'm an AI assistant designed to provide quick answers to common library questions and help guide you to the resources you need.",
+    "follow_up": "My purpose is to make library services more accessible and easier to navigate. Is there anything specific I can help you with?"
+  },
+  "bot_purpose": {
+    "main": "As the Library AI Assistant, I help you with:\n\n• Finding books and resources in our catalog\n• Checking library hours and schedules\n• Understanding borrowing and renewal policies\n• Research assistance and database guidance\n• Citation help and reference services\n• Answering general library questions",
+    "follow_up": "Think of me as your first point of contact for library-related queries. How can I assist you today?"
+  },
+  "contact_info": {
+    "main": "**Library Contact Information**\n\n{contact_list}",
+    "follow_up": "Need assistance with a specific department?"
+  },
+  "borrow_request": {
+    "main": "I'd be happy to help you borrow a book! To process your request, I'll need some information. Could you please provide the title or ISBN of the book you'd like to borrow?",
+    "follow_up": "Once you provide the book details, I can submit a borrow request on your behalf."
+  },
+  "reservation": {
+    "main": "I can help you reserve a book! To make a reservation, I'll need the book title or ISBN. Would you like me to search for a specific book first?",
+    "follow_up": "You can also check the book's availability before making a reservation."
+  },
+  "book_reservation": {
+    "main": "I'd be happy to help you reserve a book! To make a reservation, I'll need the book title or ISBN. What book would you like to reserve?",
+    "follow_up": "You can also check the book's availability before making a reservation.",
+    "found": "I found the following book(s). Reply with the number (e.g., '1') to reserve, or 'search' to try a different search.",
+    "not_found": "I couldn't find a book matching '{book_title}'. Would you like to try a different search? (reply 'yes' or provide a different title)",
+    "available": "Great news! '{title}' by {author} is available.\n\n📍 Location: {location}\n📅 Available copies: {copies}\n\nWould you like me to reserve it for you? (reply 'yes' or 'no')",
+    "unavailable": "I'm sorry, '{title}' by {author} is currently checked out.\n\nWould you like me to place a hold (reservation) for when it becomes available? (reply 'yes' or 'no')"
+  },
+  "my_borrows": {
+    "main": "To check your current borrow status, please log into your account and visit the 'My Borrow Requests' page. There you can see:\n\n• Books you're currently borrowing\n• Due dates\n• Renewal options\n• Borrowing history",
+    "follow_up": "Would you like me to help you with anything else related to your account?"
+  },
+  "my_reservations": {
+    "main": "To view your reservations, please check the 'My Borrow Requests' page in your account. You can see:\n\n• Active reservations\n• Ready for pickup items\n• Reservation expiry dates\n• Cancel or modify options",
+    "follow_up": "Need help with anything else?"
+  },
+  "error": {
+    "main": "I apologize, but I encountered an error while processing your request. Please try again or contact library staff for assistance.",
+    "follow_up": "You can try rephrasing your question or ask about a different topic."
+  }
+}

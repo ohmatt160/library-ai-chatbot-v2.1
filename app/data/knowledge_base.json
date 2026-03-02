@@ -1,0 +1,174 @@
+{
+  "entries": [
+    {
+      "id": "kb_001",
+      "category": "Library Hours",
+      "questions": [
+        "When is the library open?",
+        "What are your hours?",
+        "Are you open now?",
+        "Library opening times",
+        "Closing time"
+      ],
+      "answer": "The library is open:\n\n**Regular Hours:**\n• Monday-Friday: 8:00 AM - 10:00 PM\n• Saturday-Sunday: 10:00 AM - 8:00 PM\n\n**Extended Hours (During Exams):**\n• Monday-Sunday: 7:00 AM - 12:00 AM\n\n**Holiday Schedule:**\nThe library is closed on official holidays.",
+      "metadata": {
+        "last_updated": "2024-01-15",
+        "source": "Library Policy",
+        "priority": 1
+      }
+    },
+    {
+      "id": "kb_002",
+      "category": "Borrowing Policy",
+      "questions": [
+        "How many books can I borrow?",
+        "What is the loan period?",
+        "Can I renew books?",
+        "Borrowing limits",
+        "Loan duration"
+      ],
+      "answer": "**Borrowing Limits:**\n\n**For Students:**\n• Maximum books: 5\n• Loan period: 14 days\n• Renewals allowed: 1 time (if no holds)\n\n**For Staff:**\n• Maximum books: 10\n• Loan period: 30 days\n• Renewals allowed: 2 times\n\n**Overdue Items:**\n• Fine: ₦50 per day per book\n• Maximum fine: ₦1000 per book\n• Borrowing privileges suspended until fines paid",
+      "metadata": {
+        "last_updated": "2024-01-15",
+        "source": "Circulation Policy",
+        "priority": 1
+      }
+    },
+    {
+      "id": "kb_003",
+      "category": "Library Services",
+      "questions": [
+        "What services does the library offer?",
+        "Can I print in the library?",
+        "Is there WiFi?",
+        "Study rooms",
+        "Research help"
+      ],
+      "answer": "**Library Services:**\n\n1. **Borrowing Services** - Books, journals, media\n2. **Research Assistance** - Librarian consultations\n3. **Printing & Copying** - B&W (₦10/page), Color (₦50/page)\n4. **WiFi Access** - 'Library-WiFi' network\n5. **Study Spaces** - Quiet zones, group study rooms\n6. **Computer Lab** - 50+ computers with internet\n7. **Database Access** - 50+ academic databases\n8. **Interlibrary Loan** - Request materials from other libraries\n9. **Reference Desk** - Research and citation help\n10. **Workshops** - Regular training sessions",
+      "metadata": {
+        "last_updated": "2024-01-15",
+        "source": "Services Brochure",
+        "priority": 2
+      }
+    },
+    {
+      "id": "kb_004",
+      "category": "Finding Books",
+      "questions": [
+        "How do I find a book?",
+        "Search the catalog",
+        "Locate books on shelf",
+        "Call numbers",
+        "Book locations"
+      ],
+      "answer": "**Finding Books in the Library:**\n\n1. **Search Online Catalog:**\n   • Visit library website\n   • Use search box\n   • Filter by author, title, subject\n\n2. **Understand Call Numbers:**\n   • Books organized by Library of Congress system\n   • Example: QA76.73.P98 (Computer Science section)\n\n3. **Locate in Library:**\n   • Ground Floor: Reference, New Arrivals\n   • 1st Floor: Social Sciences, Humanities\n   • 2nd Floor: Sciences, Engineering\n   • 3rd Floor: Quiet Study, Special Collections\n\n4. **Get Help:**\n   • Ask at circulation desk\n   • Use library floor maps\n   • Request librarian assistance",
+      "metadata": {
+        "last_updated": "2024-01-15",
+        "source": "Library Guide",
+        "priority": 2
+      }
+    },
+    {
+      "id": "kb_005",
+      "category": "Digital Resources",
+      "questions": [
+        "Online databases",
+        "E-books access",
+        "Journal articles",
+        "Remote access",
+        "Electronic resources"
+      ],
+      "answer": "**Digital Resources Available:**\n\n**Databases (On-campus):**\n• JSTOR - Arts & Sciences\n• IEEE Xplore - Engineering\n• ScienceDirect - Science\n• SpringerLink - Multidisciplinary\n• PubMed - Medicine\n• ACM Digital Library - Computing\n• ProQuest - Dissertations & Theses\n\n**E-Book Collections:**\n• EBSCO eBooks\n• Springer eBooks\n• O'Reilly Learning\n\n**Remote Access:**\nUse your library credentials to access all digital resources from anywhere.\n\n**Research Guides:**\nSubject-specific guides available on library website.",
+      "metadata": {
+        "last_updated": "2024-01-15",
+        "source": "Digital Resources",
+        "priority": 2
+      }
+    },
+    {
+      "id": "kb_006",
+      "category": "Library Facilities",
+      "questions": [
+        "Study areas",
+        "Computer lab",
+        "Group study rooms",
+        "Printing facilities",
+        "Library layout"
+      ],
+      "answer": "**Library Facilities:**\n\n**Ground Floor:**\n• Circulation Desk\n• Reference Collection\n• New Arrivals\n• Group Study Rooms (Bookable)\n• Computer Lab (50+ PCs)\n• Printing/Copying Station\n\n**First Floor:**\n• Social Sciences Collection\n• Humanities Collection\n• Quiet Study Area\n• Current Periodicals\n\n**Second Floor:**\n• Sciences Collection\n• Engineering Collection\n• Quiet Study Carrels\n• Thesis Collection\n\n**Third Floor:**\n• Special Collections\n• Archives\n• Silent Study Zone\n• Faculty Research Area\n\n**Other Facilities:**\n• WiFi throughout building\n• Drinking water stations\n• Restrooms on each floor\n• Elevator access\n• Wheelchair accessible",
+      "metadata": {
+        "last_updated": "2024-01-15",
+        "source": "Facility Guide",
+        "priority": 3
+      }
+    },
+    {
+      "id": "kb_007",
+      "category": "Membership",
+      "questions": [
+        "Who can use the library?",
+        "Library membership",
+        "Alumni access",
+        "Visitor policy",
+        "Library card"
+      ],
+      "answer": "**Library Membership:**\n\n**Primary Users (Automatic Membership):**\n• All registered students\n• All staff members\n• Use your ID as library card\n\n**Secondary Users (With Conditions):**\n• Alumni: Free access with alumni card\n• Visiting scholars: Letter from department required\n• Consortium members: Reciprocal agreement\n\n**Guest Users:**\n• Limited access to physical collection\n• No borrowing privileges\n• Internet access: ₦500/day\n\n**All users must:**\n• Register at circulation desk\n• Follow library rules and regulations\n• Respect quiet study areas",
+      "metadata": {
+        "last_updated": "2024-01-15",
+        "source": "Membership Policy",
+        "priority": 3
+      }
+    },
+    {
+      "id": "kb_008",
+      "category": "Research Help",
+      "questions": [
+        "How to do research?",
+        "Literature review",
+        "Finding articles",
+        "Citation help",
+        "Research consultation"
+      ],
+      "answer": "**Getting Research Help:**\n\n1. **Research Consultations:**\n   • Book appointment with subject librarian\n   • 30-60 minute sessions\n   • Help with search strategies, databases, citations\n\n2. **Research Guides:**\n   • Subject-specific guides on library website\n   • Database recommendations\n   • Citation style guides\n\n3. **Workshops:**\n   • Database training sessions\n   • Citation management (Zotero/Mendeley)\n   • Research skills development\n\n4. **Online Help:**\n   • Live chat with librarian\n   • Email research questions\n   • Video tutorials on website\n\n5. **Citation Help:**\n   • Style guides at reference desk\n   • Online citation generators\n   • Individual consultation available",
+      "metadata": {
+        "last_updated": "2024-01-15",
+        "source": "Research Services",
+        "priority": 2
+      }
+    },
+    {
+      "id": "kb_009",
+      "category": "Library Rules",
+      "questions": [
+        "Library policies",
+        "Code of conduct",
+        "Food and drink",
+        "Noise policy",
+        "Cell phone use"
+      ],
+      "answer": "**Library Rules & Conduct:**\n\n**General Conduct:**\n• Respect quiet study areas\n• Keep conversations at low volume\n• Use cell phones in designated areas only\n• No disruptive behavior\n\n**Food & Drink:**\n• Covered drinks allowed\n• Snacks allowed in cafeteria only\n• No hot meals in study areas\n• Clean up after yourself\n\n**Resource Use:**\n• Handle library materials carefully\n• Return books on time\n• Report damaged items\n• No marking in books\n\n**Computer Use:**\n• Academic purposes priority\n• No inappropriate websites\n• Save files to personal devices\n• Log out when finished\n\n**Violations may result in:**\n• Warning\n• Temporary suspension\n• Loss of privileges\n• Disciplinary action",
+      "metadata": {
+        "last_updated": "2024-01-15",
+        "source": "Conduct Policy",
+        "priority": 3
+      }
+    },
+    {
+      "id": "kb_010",
+      "category": "Contact Information",
+      "questions": [
+        "How to contact library?",
+        "Library phone number",
+        "Email address",
+        "Staff directory",
+        "Location address"
+      ],
+      "answer": "**Contact the Library:**\n\n**Main Library:**\n📍 Address: University Library\n           Campus Main Building\n📞 Phone: +234 (0)123 456 7890\n📧 Email: library@university.edu\n🌐 Website: library.university.edu\n\n**Department Contacts:**\n• Circulation Desk: Ext. 1001\n• Reference Desk: Ext. 1002\n• Technical Services: Ext. 1003\n• Digital Resources: Ext. 1004\n• Interlibrary Loan: Ext. 1005\n\n**Social Media:**\n• Twitter: @UniversityLibrary\n• Facebook: University Library\n• Instagram: @universitylibrary\n\n**Office Hours:**\nMonday-Friday: 8:00 AM - 5:00 PM",
+      "metadata": {
+        "last_updated": "2024-01-15",
+        "source": "Contact Info",
+        "priority": 1
+      }
+    }
+  ]
+}

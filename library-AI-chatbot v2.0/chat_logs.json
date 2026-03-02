@@ -1,0 +1,788 @@
+[
+  {
+    "timestamp": 1770391515.2007172,
+    "datetime": "2026-02-06 15:25:15",
+    "user_id": "anon_76f2a3bd-53de-4ef7-b45c-91a2b44d4e7f",
+    "session_id": "76f2a3bd-53de-4ef7-b45c-91a2b44d4e7f",
+    "user_message": "I want to find books about Python",
+    "bot_response": "I couldn't find any books matching '{query}'. Try using different keywords or check the spelling.",
+    "intent": "book_search",
+    "confidence": 0.8,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "ConversationState.GREETING",
+      "entities": {},
+      "user_preferences": {}
+    }
+  },
+  {
+    "timestamp": 1770391515.2497609,
+    "datetime": "2026-02-06 15:25:15",
+    "user_id": "anon_222dce08-6746-4898-84b5-b6609cd7897a",
+    "session_id": "222dce08-6746-4898-84b5-b6609cd7897a",
+    "user_message": "How do I contact the circulation desk?",
+    "bot_response": "\ud83d\udcde **CONTACT INFORMATION**\n\n\u2022 **Circulation Desk**\n  \ud83d\udcde (123) 456-7890\n  \ud83d\udce7 circulation@babcock.edu.ng\n  \ud83d\udd50 Hours: 8 AM - 10 PM\n\u2022 **Research Help**\n  \ud83d\udcde (123) 456-7891\n  \ud83d\udce7 research@babcock.edu.ng\n  \ud83d\udd50 Hours: 9 AM - 5 PM",
+    "intent": "contact_info",
+    "confidence": 0.9,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "ConversationState.GREETING",
+      "entities": {},
+      "user_preferences": {}
+    }
+  },
+  {
+    "timestamp": 1770391582.9773548,
+    "datetime": "2026-02-06 15:26:22",
+    "user_id": "anon_f4bb2e2e-5f30-4195-b798-32b39d4d83e4",
+    "session_id": "f4bb2e2e-5f30-4195-b798-32b39d4d83e4",
+    "user_message": "I want to find books about Python",
+    "bot_response": "I found 1 book(s) matching your search:\n\n\u2022 **Python Programming** by John Smith\n  \ud83d\udccd Location: Shelf 4A, Computer Science\n  \ud83d\udcc5 Available: 3 copies\n\nWould you like more details about any of these books?",
+    "intent": "book_search",
+    "confidence": 0.8,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "ConversationState.GREETING",
+      "entities": {},
+      "user_preferences": {}
+    }
+  },
+  {
+    "timestamp": 1770588854.1746674,
+    "datetime": "2026-02-08 23:14:14",
+    "user_id": "anon_de1d1eec-229b-4c56-af16-225ccdec74fa",
+    "session_id": "de1d1eec-229b-4c56-af16-225ccdec74fa",
+    "user_message": "What are the library hours?",
+    "bot_response": "\ud83d\udcda **Library Hours**\n\n**Weekdays (Mon-Fri):** 8:00 AM - 10:00 PM\n**Weekends (Sat-Sun):** 10:00 AM - 8:00 PM\n\n**Special Hours:**\n\u2022 Exam Period: 7:00 AM - 12:00 AM\n\u2022 Holidays: Closed\n\nCurrent time: 2026-02-08 23:14:14\n\nWould you like to know about specific services or holiday schedules?",
+    "intent": "library_hours",
+    "confidence": 0.95,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "ConversationState.GREETING",
+      "entities": {},
+      "user_preferences": {}
+    }
+  },
+  {
+    "timestamp": 1770588961.2525063,
+    "datetime": "2026-02-08 23:16:01",
+    "user_id": "anon_de1d1eec-229b-4c56-af16-225ccdec74fa",
+    "session_id": "de1d1eec-229b-4c56-af16-225ccdec74fa",
+    "user_message": "hi",
+    "bot_response": "Good evening! \ud83d\udcda **Hello! I'm the Babcock University Library Assistant.**\n\nI can help you with:\n\u2022 \ud83d\udcda Finding books and resources\n\u2022 \ud83d\udcda Library hours and policies\n\u2022 \ud83d\udcda Research and database access\n\u2022 \ud83d\udcda Citation and reference help\n\u2022 \ud83d\udcda\u00ac General library information\n\n**How can I assist you today?**\n\nTry asking me something like:\n\"What are the library hours?\"\n\"How do I borrow a book?\"\n\"Find books about computer science\"",
+    "intent": "greeting",
+    "confidence": 0.9,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "greeting",
+      "entities": {},
+      "user_preferences": {},
+      "last_intent": "library_hours",
+      "last_entities": [],
+      "conversation_history": [
+        "What are the library hours?"
+      ]
+    }
+  },
+  {
+    "timestamp": 1770891923.682751,
+    "datetime": "2026-02-12 11:25:23",
+    "user_id": "anon_957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "session_id": "957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "user_message": "hi",
+    "bot_response": "Good morning! \ud83d\udcda **Hello! I'm the Babcock University Library Assistant.**\n\nI can help you with:\n\u2022 \ud83d\udcda Finding books and resources\n\u2022 \ud83d\udcda Library hours and policies\n\u2022 \ud83d\udcda Research and database access\n\u2022 \ud83d\udcda Citation and reference help\n\u2022 \ud83d\udcda\u00ac General library information\n\n**How can I assist you today?**\n\nTry asking me something like:\n\"What are the library hours?\"\n\"How do I borrow a book?\"\n\"Find books about computer science\"",
+    "intent": "greeting",
+    "confidence": 0.9,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "ConversationState.GREETING",
+      "entities": {},
+      "user_preferences": {}
+    }
+  },
+  {
+    "timestamp": 1770892082.1302114,
+    "datetime": "2026-02-12 11:28:02",
+    "user_id": "anon_957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "session_id": "957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "user_message": "hi",
+    "bot_response": "Good morning! \ud83d\udcda **Hello! I'm the Babcock University Library Assistant.**\n\nI can help you with:\n\u2022 \ud83d\udcda Finding books and resources\n\u2022 \ud83d\udcda Library hours and policies\n\u2022 \ud83d\udcda Research and database access\n\u2022 \ud83d\udcda Citation and reference help\n\u2022 \ud83d\udcda\u00ac General library information\n\n**How can I assist you today?**\n\nTry asking me something like:\n\"What are the library hours?\"\n\"How do I borrow a book?\"\n\"Find books about computer science\"",
+    "intent": "greeting",
+    "confidence": 0.9,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "greeting",
+      "entities": {},
+      "user_preferences": {},
+      "last_intent": "greeting",
+      "last_entities": [],
+      "conversation_history": [
+        "hi"
+      ]
+    }
+  },
+  {
+    "timestamp": 1770892085.3227105,
+    "datetime": "2026-02-12 11:28:05",
+    "user_id": "anon_957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "session_id": "957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "user_message": "hi",
+    "bot_response": "Good morning! \ud83d\udcda **Hello! I'm the Babcock University Library Assistant.**\n\nI can help you with:\n\u2022 \ud83d\udcda Finding books and resources\n\u2022 \ud83d\udcda Library hours and policies\n\u2022 \ud83d\udcda Research and database access\n\u2022 \ud83d\udcda Citation and reference help\n\u2022 \ud83d\udcda\u00ac General library information\n\n**How can I assist you today?**\n\nTry asking me something like:\n\"What are the library hours?\"\n\"How do I borrow a book?\"\n\"Find books about computer science\"",
+    "intent": "greeting",
+    "confidence": 0.9,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "greeting",
+      "entities": {},
+      "user_preferences": {},
+      "last_intent": "greeting",
+      "last_entities": [],
+      "conversation_history": [
+        "hi"
+      ]
+    }
+  },
+  {
+    "timestamp": 1770892210.2685814,
+    "datetime": "2026-02-12 11:30:10",
+    "user_id": "anon_957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "session_id": "957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "user_message": "hi",
+    "bot_response": "Good morning! \n\ud83d\udcda **Hello! I'm the Babcock University Library Assistant.**\n\nI can help you with:\n\u2022 \ud83d\udcda Finding books and resources\n\u2022 \ud83d\udcda Library hours and policies\n\u2022 \ud83d\udcda Research and database access\n\u2022 \ud83d\udcda Citation and reference help\n\u2022 \ud83d\udcda\u00ac General library information\n\n**How can I assist you today?**\n\nTry asking me something like:\n\"What are the library hours?\"\n\"How do I borrow a book?\"\n\"Find books about computer science\"",
+    "intent": "greeting",
+    "confidence": 0.9,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "greeting",
+      "entities": {},
+      "user_preferences": {},
+      "last_intent": "greeting",
+      "last_entities": [],
+      "conversation_history": [
+        "hi"
+      ]
+    }
+  },
+  {
+    "timestamp": 1770892328.358723,
+    "datetime": "2026-02-12 11:32:08",
+    "user_id": "anon_957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "session_id": "957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "user_message": "hi",
+    "bot_response": "Good morning! \ud83d\udcda I'm the Babcock University Library Assistant.**\n\nI can help you with:\n\u2022 \ud83d\udcda Finding books and resources\n\u2022 \ud83d\udcda Library hours and policies\n\u2022 \ud83d\udcda Research and database access\n\u2022 \ud83d\udcda Citation and reference help\n\u2022 \ud83d\udcda\u00ac General library information\n\n**How can I assist you today?**\n\nTry asking me something like:\n\"What are the library hours?\"\n\"How do I borrow a book?\"\n\"Find books about computer science\"",
+    "intent": "greeting",
+    "confidence": 0.9,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "greeting",
+      "entities": {},
+      "user_preferences": {},
+      "last_intent": "greeting",
+      "last_entities": [],
+      "conversation_history": [
+        "hi"
+      ]
+    }
+  },
+  {
+    "timestamp": 1770908504.6781569,
+    "datetime": "2026-02-12 16:01:44",
+    "user_id": "anon_957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "session_id": "957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "user_message": "what is your name ",
+    "bot_response": "I'm not sure I fully understand your question about {topic}. Could you provide more details or rephrase it?",
+    "intent": "introduction",
+    "confidence": 0.4,
+    "processing_method": "clarification",
+    "context": {
+      "history": [],
+      "state": "ConversationState.GREETING",
+      "entities": {},
+      "user_preferences": {}
+    }
+  },
+  {
+    "timestamp": 1770908644.4210892,
+    "datetime": "2026-02-12 16:04:04",
+    "user_id": "anon_957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "session_id": "957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "user_message": "what is your name ",
+    "bot_response": "I'm not sure I fully understand your question about {topic}. Could you provide more details or rephrase it?",
+    "intent": "introduction",
+    "confidence": 0.4,
+    "processing_method": "clarification",
+    "context": {
+      "history": [],
+      "state": "greeting",
+      "entities": {},
+      "user_preferences": {},
+      "last_intent": "introduction",
+      "last_entities": [],
+      "conversation_history": [
+        "what is your name "
+      ]
+    }
+  },
+  {
+    "timestamp": 1770908818.3517494,
+    "datetime": "2026-02-12 16:06:58",
+    "user_id": "anon_957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "session_id": "957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "user_message": "what is your name ",
+    "bot_response": "I'm the Babcock University Library Assistant.\n\nTry asking me something like: what can you do?",
+    "intent": "introduction",
+    "confidence": 0.4,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "greeting",
+      "entities": {},
+      "user_preferences": {},
+      "last_intent": "introduction",
+      "last_entities": [],
+      "conversation_history": [
+        "what is your name "
+      ]
+    }
+  },
+  {
+    "timestamp": 1770908960.194067,
+    "datetime": "2026-02-12 16:09:20",
+    "user_id": "anon_957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "session_id": "957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "user_message": "what is your name ",
+    "bot_response": "I'm the Babcock University Library Assistant.\n\nTry asking me something like: what can you do?",
+    "intent": "introduction",
+    "confidence": 0.4,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "greeting",
+      "entities": {},
+      "user_preferences": {},
+      "last_intent": "introduction",
+      "last_entities": [],
+      "conversation_history": [
+        "what is your name "
+      ]
+    }
+  },
+  {
+    "timestamp": 1770908965.4098005,
+    "datetime": "2026-02-12 16:09:25",
+    "user_id": "anon_957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "session_id": "957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "user_message": "what is your name ",
+    "bot_response": "I'm the Babcock University Library Assistant.\n\nTry asking me something like: what can you do?",
+    "intent": "introduction",
+    "confidence": 0.4,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "greeting",
+      "entities": {},
+      "user_preferences": {},
+      "last_intent": "introduction",
+      "last_entities": [],
+      "conversation_history": [
+        "what is your name "
+      ]
+    }
+  },
+  {
+    "timestamp": 1770909084.1712863,
+    "datetime": "2026-02-12 16:11:24",
+    "user_id": "anon_957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "session_id": "957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "user_message": "Who created you?",
+    "bot_response": "I was created by the Babcock University Library team to assist users like you. I'm an AI assistant designed to provide quick answers to common library questions and help guide you to the resources you need.\n\nMy purpose is to make library services more accessible and easier to navigate. Is there anything specific I can help you with?",
+    "intent": "bot_identity",
+    "confidence": 0.4,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "greeting",
+      "entities": {},
+      "user_preferences": {},
+      "last_intent": "introduction",
+      "last_entities": [],
+      "conversation_history": [
+        "what is your name "
+      ]
+    }
+  },
+  {
+    "timestamp": 1770909140.9680145,
+    "datetime": "2026-02-12 16:12:20",
+    "user_id": "anon_957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "session_id": "957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "user_message": "Who designed you?",
+    "bot_response": "I was created by the Babcock University Library team to assist users like you. I'm an AI assistant designed to provide quick answers to common library questions and help guide you to the resources you need.\n\nMy purpose is to make library services more accessible and easier to navigate. Is there anything specific I can help you with?",
+    "intent": "bot_identity",
+    "confidence": 0.4,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "greeting",
+      "entities": {},
+      "user_preferences": {},
+      "last_intent": "bot_identity",
+      "last_entities": [],
+      "conversation_history": [
+        "Who created you?"
+      ]
+    }
+  },
+  {
+    "timestamp": 1770909491.800255,
+    "datetime": "2026-02-12 16:18:11",
+    "user_id": "anon_957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "session_id": "957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "user_message": "I need a book on Python",
+    "bot_response": "I found 1 book(s) matching your search:\n\n\u2022 **Python Programming** by John Smith\n  \ud83d\udccd Location: Shelf 4A\n  \ud83d\udcc5 Available: 3 copies\n\nWould you like more details about any of these books?",
+    "intent": "book_search",
+    "confidence": 0.8,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "greeting",
+      "entities": {},
+      "user_preferences": {},
+      "last_intent": "bot_identity",
+      "last_entities": [],
+      "conversation_history": [
+        "Who designed you?"
+      ]
+    }
+  },
+  {
+    "timestamp": 1770909662.1382802,
+    "datetime": "2026-02-12 16:21:02",
+    "user_id": "anon_957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "session_id": "957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "user_message": "How do I contact the library?",
+    "bot_response": "I'm here to help with library services. How can I assist you today?",
+    "intent": "contact_info",
+    "confidence": 0.9,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "greeting",
+      "entities": {},
+      "user_preferences": {},
+      "last_intent": "book_search",
+      "last_entities": [],
+      "conversation_history": [
+        "I need a book on Python"
+      ]
+    }
+  },
+  {
+    "timestamp": 1770924255.9879503,
+    "datetime": "2026-02-12 20:24:15",
+    "user_id": "anon_957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "session_id": "957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "user_message": "How do I contact the library?",
+    "bot_response": "I'm here to help with library services. How can I assist you today?",
+    "intent": "contact_info",
+    "confidence": 0.9,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "ConversationState.GREETING",
+      "entities": {},
+      "user_preferences": {}
+    }
+  },
+  {
+    "timestamp": 1770924645.2548182,
+    "datetime": "2026-02-12 20:30:45",
+    "user_id": "anon_957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "session_id": "957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "user_message": "How do I contact the library?",
+    "bot_response": "**Library Contact Information**\n\n\u2022 **Circulation**\n  \ud83d\udcde 123-456\n  \ud83d\udce7 lib@babcock.edu\n  \ud83d\udd50 Hours: 8AM-10PM",
+    "intent": "contact_info",
+    "confidence": 0.9,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "greeting",
+      "entities": {},
+      "user_preferences": {},
+      "last_intent": "contact_info",
+      "last_entities": [],
+      "conversation_history": [
+        "How do I contact the library?"
+      ]
+    }
+  },
+  {
+    "timestamp": 1770924708.8451507,
+    "datetime": "2026-02-12 20:31:48",
+    "user_id": "anon_957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "session_id": "957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "user_message": "What are the hours today?",
+    "bot_response": "\ud83d\udcda **Library Hours**\n\n**Weekdays (Mon-Fri):** 8:00 AM - 10:00 PM\n**Weekends (Sat-Sun):** 10:00 AM - 8:00 PM\n\n**Special Hours:**\n\u2022 Exam Period: 7:00 AM - 12:00 AM\n\u2022 Holidays: Closed\n\nCurrent time: 2026-02-12 20:31:48\n\nWould you like to know about specific services or holiday schedules?",
+    "intent": "library_hours",
+    "confidence": 0.85,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "greeting",
+      "entities": {},
+      "user_preferences": {},
+      "last_intent": "contact_info",
+      "last_entities": [],
+      "conversation_history": [
+        "How do I contact the library?"
+      ]
+    }
+  },
+  {
+    "timestamp": 1770924880.9354765,
+    "datetime": "2026-02-12 20:34:40",
+    "user_id": "anon_957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "session_id": "957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "user_message": "I need help with my research paper",
+    "bot_response": "I'm not sure I fully understand your question about {topic}. Could you provide more details or rephrase it?\n\nI can help you with:\n\u2022 Finding books and articles\n\u2022 Library hours and policies\n\u2022 Borrowing and returning items\n\u2022 Research and citation help\n\u2022 Library services and facilities",
+    "intent": "research_assistance",
+    "confidence": 0.85,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "greeting",
+      "entities": {},
+      "user_preferences": {},
+      "last_intent": "library_hours",
+      "last_entities": [
+        {
+          "text": "the hours",
+          "label": "TIME",
+          "type": "spacy",
+          "start": 9,
+          "end": 18
+        },
+        {
+          "text": "today",
+          "label": "DATE",
+          "type": "spacy",
+          "start": 19,
+          "end": 24
+        }
+      ],
+      "conversation_history": [
+        "What are the hours today?"
+      ]
+    }
+  },
+  {
+    "timestamp": 1770925121.556793,
+    "datetime": "2026-02-12 20:38:41",
+    "user_id": "anon_957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "session_id": "957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "user_message": "I need help with my research paper",
+    "bot_response": "I can help you with research! Here are some resources:\n\n**Databases Available:**\n\u2022 JSTOR (Arts & Sciences)\n\u2022 IEEE Xplore (Engineering)\n\u2022 ScienceDirect (Science)\n\u2022 SpringerLink (All disciplines)\n\u2022 PubMed (Medicine)\n\n**Research Guides:** Available for each department on the library website.\n\nWould you like help with a specific database or finding articles on a topic?",
+    "intent": "research_assistance",
+    "confidence": 0.85,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "greeting",
+      "entities": {},
+      "user_preferences": {},
+      "last_intent": "research_assistance",
+      "last_entities": [],
+      "conversation_history": [
+        "I need help with my research paper"
+      ]
+    }
+  },
+  {
+    "timestamp": 1770925744.707417,
+    "datetime": "2026-02-12 20:49:04",
+    "user_id": "anon_957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "session_id": "957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "user_message": "I need help with my research paper",
+    "bot_response": "I can help you with research! Here are some resources:\n\n**Databases Available:**\n\u2022 JSTOR (Arts & Sciences)\n\u2022 IEEE Xplore (Engineering)\n\u2022 ScienceDirect (Science)\n\u2022 SpringerLink (All disciplines)\n\u2022 PubMed (Medicine)\n\n**Research Guides:** Available for each department on the library website.\n\nWould you like help with a specific database or finding articles on a topic?",
+    "intent": "research_assistance",
+    "confidence": 0.85,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "greeting",
+      "entities": {},
+      "user_preferences": {},
+      "last_intent": "research_assistance",
+      "last_entities": [],
+      "conversation_history": [
+        "I need help with my research paper"
+      ]
+    }
+  },
+  {
+    "timestamp": 1770926539.4776495,
+    "datetime": "2026-02-12 21:02:19",
+    "user_id": "anon_957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "session_id": "957c6d13-628e-4902-9ed5-c616e611c4a3",
+    "user_message": "research",
+    "bot_response": "I can help you with research! Here are some resources:\n\n**Databases Available:**\n\u2022 JSTOR (Arts & Sciences)\n\u2022 IEEE Xplore (Engineering)\n\u2022 ScienceDirect (Science)\n\u2022 SpringerLink (All disciplines)\n\u2022 PubMed (Medicine)\n\n**Research Guides:** Available for each department on the library website.\n\nWould you like help with a specific database or finding articles on a topic?",
+    "intent": "research_assistance",
+    "confidence": 0.85,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "greeting",
+      "entities": {},
+      "user_preferences": {},
+      "last_intent": "research_assistance",
+      "last_entities": [],
+      "conversation_history": [
+        "I need help with my research paper"
+      ]
+    }
+  },
+  {
+    "timestamp": 1770974511.4374654,
+    "datetime": "2026-02-13 10:21:51",
+    "user_id": "anon_24f63c2f-6ca9-48fd-b7e3-ef33bed951e5",
+    "session_id": "24f63c2f-6ca9-48fd-b7e3-ef33bed951e5",
+    "user_message": "hi",
+    "bot_response": "Good morning! \ud83d\udcda I'm the Babcock University Library Assistant.**\n\nI can help you with:\n\u2022 \ud83d\udcda Finding books and resources\n\u2022 \ud83d\udcda Library hours and policies\n\u2022 \ud83d\udcda Research and database access\n\u2022 \ud83d\udcda Citation and reference help\n\u2022 \ud83d\udcda\u00ac General library information\n\n**How can I assist you today?**\n\nTry asking me something like:\n\"What are the library hours?\"\n\"How do I borrow a book?\"\n\"Find books about computer science\"",
+    "intent": "greeting",
+    "confidence": 0.9,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "ConversationState.GREETING",
+      "entities": {},
+      "user_preferences": {}
+    }
+  },
+  {
+    "timestamp": 1770980005.0956926,
+    "datetime": "2026-02-13 11:53:25",
+    "user_id": "7901dd40-6fcc-45fa-bc42-7ac0d3b6832d",
+    "session_id": "24f63c2f-6ca9-48fd-b7e3-ef33bed951e5",
+    "user_message": "hi",
+    "bot_response": "Good morning! \ud83d\udcda I'm the Babcock University Library Assistant.**\n\nI can help you with:\n\u2022 \ud83d\udcda Finding books and resources\n\u2022 \ud83d\udcda Library hours and policies\n\u2022 \ud83d\udcda Research and database access\n\u2022 \ud83d\udcda Citation and reference help\n\u2022 \ud83d\udcda\u00ac General library information\n\n**How can I assist you today?**\n\nTry asking me something like:\n\"What are the library hours?\"\n\"How do I borrow a book?\"\n\"Find books about computer science\"",
+    "intent": "greeting",
+    "confidence": 0.9,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "ConversationState.GREETING",
+      "entities": {},
+      "user_preferences": {}
+    }
+  },
+  {
+    "timestamp": 1771074056.2621486,
+    "datetime": "2026-02-14 14:00:56",
+    "user_id": "1df11ab4-9ac0-4291-b08f-be8384c64883",
+    "session_id": "c9e02b6e-18e7-46da-af8e-f7ba36f8130b",
+    "user_message": "hi",
+    "bot_response": "Good afternoon! \ud83d\udcda I'm the Babcock University Library Assistant.**\n\nI can help you with:\n\u2022 \ud83d\udcda Finding books and resources\n\u2022 \ud83d\udcda Library hours and policies\n\u2022 \ud83d\udcda Research and database access\n\u2022 \ud83d\udcda Citation and reference help\n\u2022 \ud83d\udcda\u00ac General library information\n\n**How can I assist you today?**\n\nTry asking me something like:\n\"What are the library hours?\"\n\"How do I borrow a book?\"\n\"Find books about computer science\"",
+    "intent": "greeting",
+    "confidence": 0.9,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "ConversationState.GREETING",
+      "entities": {},
+      "user_preferences": {}
+    }
+  },
+  {
+    "timestamp": 1771105147.8391163,
+    "datetime": "2026-02-14 22:39:07",
+    "user_id": "1b346e33-0ee8-4e17-9a87-8fc9495add86",
+    "session_id": "c9e02b6e-18e7-46da-af8e-f7ba36f8130b",
+    "user_message": "hi",
+    "bot_response": "Good evening! \ud83d\udcda I'm the Babcock University Library Assistant.**\n\nI can help you with:\n\u2022 \ud83d\udcda Finding books and resources\n\u2022 \ud83d\udcda Library hours and policies\n\u2022 \ud83d\udcda Research and database access\n\u2022 \ud83d\udcda Citation and reference help\n\u2022 \ud83d\udcda\u00ac General library information\n\n**How can I assist you today?**\n\nTry asking me something like:\n\"What are the library hours?\"\n\"How do I borrow a book?\"\n\"Find books about computer science\"",
+    "intent": "greeting",
+    "confidence": 0.9,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "ConversationState.GREETING",
+      "entities": {},
+      "user_preferences": {}
+    }
+  },
+  {
+    "timestamp": 1771105157.4347205,
+    "datetime": "2026-02-14 22:39:17",
+    "user_id": "1b346e33-0ee8-4e17-9a87-8fc9495add86",
+    "session_id": "c9e02b6e-18e7-46da-af8e-f7ba36f8130b",
+    "user_message": "hi",
+    "bot_response": "Good evening! \ud83d\udcda I'm the Babcock University Library Assistant.**\n\nI can help you with:\n\u2022 \ud83d\udcda Finding books and resources\n\u2022 \ud83d\udcda Library hours and policies\n\u2022 \ud83d\udcda Research and database access\n\u2022 \ud83d\udcda Citation and reference help\n\u2022 \ud83d\udcda\u00ac General library information\n\n**How can I assist you today?**\n\nTry asking me something like:\n\"What are the library hours?\"\n\"How do I borrow a book?\"\n\"Find books about computer science\"",
+    "intent": "greeting",
+    "confidence": 0.9,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "greeting",
+      "entities": {},
+      "user_preferences": {},
+      "last_intent": "greeting",
+      "last_entities": [],
+      "conversation_history": [
+        "hi"
+      ]
+    }
+  },
+  {
+    "timestamp": 1771105194.6782498,
+    "datetime": "2026-02-14 22:39:54",
+    "user_id": "1b346e33-0ee8-4e17-9a87-8fc9495add86",
+    "session_id": "c9e02b6e-18e7-46da-af8e-f7ba36f8130b",
+    "user_message": "Can you help with research?",
+    "bot_response": "I can help you with research! Here are some resources:\n\n**Databases Available:**\n\u2022 JSTOR (Arts & Sciences)\n\u2022 IEEE Xplore (Engineering)\n\u2022 ScienceDirect (Science)\n\u2022 SpringerLink (All disciplines)\n\u2022 PubMed (Medicine)\n\n**Research Guides:** Available for each department on the library website.\n\nWould you like help with a specific database or finding articles on a topic?",
+    "intent": "research_assistance",
+    "confidence": 0.85,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "greeting",
+      "entities": {},
+      "user_preferences": {},
+      "last_intent": "greeting",
+      "last_entities": [],
+      "conversation_history": [
+        "hi"
+      ]
+    }
+  },
+  {
+    "timestamp": 1771106215.8659322,
+    "datetime": "2026-02-14 22:56:55",
+    "user_id": "1b346e33-0ee8-4e17-9a87-8fc9495add86",
+    "session_id": "c9e02b6e-18e7-46da-af8e-f7ba36f8130b",
+    "user_message": "hi",
+    "bot_response": "Good evening! \ud83d\udcda I'm the Babcock University Library Assistant.**\n\nI can help you with:\n\u2022 \ud83d\udcda Finding books and resources\n\u2022 \ud83d\udcda Library hours and policies\n\u2022 \ud83d\udcda Research and database access\n\u2022 \ud83d\udcda Citation and reference help\n\u2022 \ud83d\udcda\u00ac General library information\n\n**How can I assist you today?**\n\nTry asking me something like:\n\"What are the library hours?\"\n\"How do I borrow a book?\"\n\"Find books about computer science\"",
+    "intent": "greeting",
+    "confidence": 0.9,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "greeting",
+      "entities": {},
+      "user_preferences": {},
+      "last_intent": "research_assistance",
+      "last_entities": [],
+      "conversation_history": [
+        "Can you help with research?"
+      ]
+    }
+  },
+  {
+    "timestamp": 1771106218.32823,
+    "datetime": "2026-02-14 22:56:58",
+    "user_id": "1b346e33-0ee8-4e17-9a87-8fc9495add86",
+    "session_id": "c9e02b6e-18e7-46da-af8e-f7ba36f8130b",
+    "user_message": "Can you help with research?",
+    "bot_response": "I can help you with research! Here are some resources:\n\n**Databases Available:**\n\u2022 JSTOR (Arts & Sciences)\n\u2022 IEEE Xplore (Engineering)\n\u2022 ScienceDirect (Science)\n\u2022 SpringerLink (All disciplines)\n\u2022 PubMed (Medicine)\n\n**Research Guides:** Available for each department on the library website.\n\nWould you like help with a specific database or finding articles on a topic?",
+    "intent": "research_assistance",
+    "confidence": 0.85,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "greeting",
+      "entities": {},
+      "user_preferences": {},
+      "last_intent": "greeting",
+      "last_entities": [],
+      "conversation_history": [
+        "hi"
+      ]
+    }
+  },
+  {
+    "timestamp": 1771501797.1889427,
+    "datetime": "2026-02-19 12:49:57",
+    "user_id": "1b346e33-0ee8-4e17-9a87-8fc9495add86",
+    "session_id": "b96e0225-35fe-4b97-8b9b-eb1af72a20b4",
+    "user_message": "hi",
+    "bot_response": "Good afternoon! \ud83d\udcda I'm the Babcock University Library Assistant.**\n\nI can help you with:\n\u2022 \ud83d\udcda Finding books and resources\n\u2022 \ud83d\udcda Library hours and policies\n\u2022 \ud83d\udcda Research and database access\n\u2022 \ud83d\udcda Citation and reference help\n\u2022 \ud83d\udcda\u00ac General library information\n\n**How can I assist you today?**\n\nTry asking me something like:\n\"What are the library hours?\"\n\"How do I borrow a book?\"\n\"Find books about computer science\"",
+    "intent": "greeting",
+    "confidence": 0.9,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "ConversationState.GREETING",
+      "entities": {},
+      "user_preferences": {}
+    }
+  },
+  {
+    "timestamp": 1771501871.2102973,
+    "datetime": "2026-02-19 12:51:11",
+    "user_id": "1b346e33-0ee8-4e17-9a87-8fc9495add86",
+    "session_id": "b96e0225-35fe-4b97-8b9b-eb1af72a20b4",
+    "user_message": "Book search",
+    "bot_response": "I couldn't find any books matching 'book search'. Try using different keywords or check the spelling.",
+    "intent": "book_search",
+    "confidence": 0.8,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "greeting",
+      "entities": {},
+      "user_preferences": {},
+      "last_intent": "greeting",
+      "last_entities": [],
+      "conversation_history": [
+        "hi"
+      ]
+    }
+  },
+  {
+    "timestamp": 1771753533.7323442,
+    "datetime": "2026-02-22 10:45:33",
+    "user_id": "1df11ab4-9ac0-4291-b08f-be8384c64883",
+    "session_id": "8568ccd2-44a8-4921-a710-31a42da67acf",
+    "user_message": "hi",
+    "bot_response": "Good morning! \ud83d\udcda I'm the Babcock University Library Assistant.**\n\nI can help you with:\n\u2022 \ud83d\udcda Finding books and resources\n\u2022 \ud83d\udcda Library hours and policies\n\u2022 \ud83d\udcda Research and database access\n\u2022 \ud83d\udcda Citation and reference help\n\u2022 \ud83d\udcda\u00ac General library information\n\n**How can I assist you today?**\n\nTry asking me something like:\n\"What are the library hours?\"\n\"How do I borrow a book?\"\n\"Find books about computer science\"",
+    "intent": "greeting",
+    "confidence": 0.9,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "ConversationState.GREETING",
+      "entities": {},
+      "user_preferences": {}
+    }
+  },
+  {
+    "timestamp": 1771753569.996694,
+    "datetime": "2026-02-22 10:46:09",
+    "user_id": "1df11ab4-9ac0-4291-b08f-be8384c64883",
+    "session_id": "8568ccd2-44a8-4921-a710-31a42da67acf",
+    "user_message": "what is your name",
+    "bot_response": "I'm the Babcock University Library Assistant.\n\nTry asking me something like: what can you do?",
+    "intent": "introduction",
+    "confidence": 0.4,
+    "processing_method": "nlp_based",
+    "context": {
+      "history": [],
+      "state": "greeting",
+      "entities": {},
+      "user_preferences": {},
+      "last_intent": "greeting",
+      "last_entities": [],
+      "conversation_history": [
+        "hi"
+      ]
+    }
+  }
+]
